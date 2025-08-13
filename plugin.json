@@ -1,0 +1,23 @@
+{
+	"developer": "官方插件开发者",
+	"version": "0.0.2",
+	"main_go_file": "main.go",
+	"plugin_name": "MongoDB小助手",
+	"backend_debug": false,
+	"frontend_debug": true,
+	"plugin_alias": "mongo-helper",
+	"frontend_routes": [
+		{
+			"path": "mongo-query",
+			"name": "mongo-query",
+			"meta": {
+				"title": "可视化查询",
+				"icon": "el-icon-search",
+				"hidden": false,
+				"service": false
+			}
+		}
+	],
+	"frontend_dev_port": 7002,
+	"frontend_2c": false
+}
